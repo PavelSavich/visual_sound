@@ -1,0 +1,202 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-2512811026498810872
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 9
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: VisualSoundMaterial_Circles
+  m_Shader: {fileID: 4800000, guid: 3c13b38ad665a4e49bc08a683156c148, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints:
+    - _Bars: 32
+    - _Segments: 256
+    m_Floats:
+    - _AddPrecomputedVelocity: 0
+    - _AlphaClip: 0
+    - _AlphaToMask: 0
+    - _BarLength: 0.3
+    - _BarWidth: 0.1
+    - _BaseRadius: 0.1
+    - _Blend: 0
+    - _BlendModePreserveSpecular: 1
+    - _BumpScale: 1
+    - _Circle1ColorSpeed: 0.4
+    - _Circle1Radius: 0.45
+    - _Circle1RotationSpeed: 0.11
+    - _Circle2ColorSpeed: 0.35
+    - _Circle2Radius: 0.4
+    - _Circle2RotationSpeed: -0.12
+    - _Circle3ColorSpeed: 0.3
+    - _Circle3Radius: 0.35
+    - _Circle3RotationSpeed: 0.051
+    - _Circle4ColorSpeed: 0.25
+    - _Circle4Radius: 0.3
+    - _Circle4RotationSpeed: -0.052
+    - _Circle5ColorSpeed: 0.2
+    - _Circle5Radius: 0.25
+    - _Circle5RotationSpeed: 0.151
+    - _Circle6ColorSpeed: 0.15
+    - _Circle6Radius: 0.2
+    - _Circle6RotationSpeed: -0.152
+    - _Circle7ColorSpeed: 0.1
+    - _Circle7Radius: 0.15
+    - _Circle7RotationSpeed: 0.21
+    - _Circle8ColorSpeed: 0.05
+    - _Circle8Radius: 0.1
+    - _Circle8RotationSpeed: -0.22
+    - _CircleCount: 8
+    - _CircleThickness: 0.05
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
+    - _ColorIntensity: 1.26
+    - _Cull: 2
+    - _Cutoff: 0.5
+    - _DetailAlbedoMapScale: 1
+    - _DetailNormalMapScale: 1
+    - _DstBlend: 0
+    - _DstBlendAlpha: 0
+    - _EnvironmentReflections: 1
+    - _FadeAmount: 1
+    - _FadeCurve: 4.43
+    - _FrequencyMultiplier: 100
+    - _GlossMapScale: 0
+    - _Glossiness: 0
+    - _GlossyReflections: 0
+    - _MaxSpikeLength: 0.26
+    - _Metallic: 0
+    - _OcclusionStrength: 1
+    - _OutlineThickness: 0.0262
+    - _OutlineWidth: 0.0138
+    - _Parallax: 0.005
+    - _QueueOffset: 0
+    - _Radius1: 0.3
+    - _Radius2: 0.414
+    - _ReceiveShadows: 1
+    - _RotationSpeed: 0.1
+    - _RotationSpeed1: 0.4
+    - _RotationSpeed2: 0.07
+    - _Smoothness: 0.5
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _SpikeBaseWidth: 0.2
+    - _SpikeIntensity: 1
+    - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
+    - _Surface: 0
+    - _WorkflowMode: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _Circle1Color: {r: 0, g: 0.15303993, b: 1, a: 1}
+    - _Circle1Color2: {r: 0.008939505, g: 1, b: 0, a: 1}
+    - _Circle2Color: {r: 0.9528302, g: 0.7741745, b: 0, a: 1}
+    - _Circle2Color2: {r: 0, g: 0.33101377, b: 0.9529412, a: 1}
+    - _Circle3Color: {r: 0.5433664, g: 0.7647059, b: 0, a: 1}
+    - _Circle3Color2: {r: 0.7647059, g: 0, b: 0.75820327, a: 1}
+    - _Circle4Color: {r: 0.7830189, g: 0.3795473, b: 0, a: 1}
+    - _Circle4Color2: {r: 0.11654504, g: 0.9150943, b: 0.69400185, a: 1}
+    - _Circle5Color: {r: 0.8156863, g: 0.2046892, b: 0, a: 1}
+    - _Circle5Color2: {r: 0.8156863, g: 0, b: 0.35208917, a: 1}
+    - _Circle6Color: {r: 0.6862745, g: 0.3143826, b: 0.031372532, a: 1}
+    - _Circle6Color2: {r: 0.34553677, g: 0.5372549, b: 0, a: 1}
+    - _Circle7Color: {r: 0.20271465, g: 0.0039215595, b: 0.6156863, a: 1}
+    - _Circle7Color2: {r: 0.011764695, g: 0.48235294, b: 0.42618084, a: 1}
+    - _Circle8Color: {r: 0.14297214, g: 0.41568628, b: 0, a: 1}
+    - _Circle8Color2: {r: 0.28235295, g: 0.18714228, b: 0, a: 1}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Color1Close: {r: 0, g: 0.5, b: 1, a: 1}
+    - _Color1Far: {r: 0, g: 0.09999997, b: 0.29999998, a: 1}
+    - _Color2Close: {r: 1, g: 0.5, b: 0, a: 1}
+    - _Color2Far: {r: 0.29999998, g: 0.09999997, b: 0, a: 1}
+    - _ColorBottom: {r: 0.735849, g: 0.6942976, b: 0.045122795, a: 1}
+    - _ColorTop: {r: 0, g: 0.6292865, b: 1, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
